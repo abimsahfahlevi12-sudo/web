@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universitas Pamulang Modern</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    .hero-bg {
+      background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .glass {
+      backdrop-filter: blur(12px);
+      background: rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar Modern -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-lg border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-2xl bg-blue-700 text-white flex items-center justify-center text-2xl shadow-lg">
+          🎓
+        </div>
+
+        <div>
+          <h1 class="text-2xl font-extrabold text-gray-900 leading-none">
+            Universitas Pamulang
+          </h1>
+          <p class="text-sm text-gray-500">
+            Excellent Future Education
+          </p>
+        </div>
+      </div>
+
+      <nav class="hidden lg:flex items-center gap-8 font-medium text-gray-700">
+        <a href="#home" class="hover:text-blue-700 transition duration-300">Home</a>
+        <a href="#tentang" class="hover:text-blue-700 transition duration-300">Tentang</a>
+        <a href="#jurusan" class="hover:text-blue-700 transition duration-300">Jurusan</a>
+        <a href="#fasilitas" class="hover:text-blue-700 transition duration-300">Fasilitas</a>
+        <a href="#kontak" class="hover:text-blue-700 transition duration-300">Kontak</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-4">
+        <button class="px-5 py-2 rounded-xl border border-blue-700 text-blue-700 hover:bg-blue-50 transition">
+          Login
+        </button>
+
+        <button class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-2xl shadow-xl transition duration-300 font-semibold">
+          Pendaftaran
+        </button>
+      </div>
+
+      <button class="lg:hidden text-3xl text-gray-700">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero-bg min-h-screen flex items-center text-white px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center pt-24">
+
+      <div>
+        <p class="uppercase tracking-[4px] text-blue-300 mb-4">
+          Kampus Modern Indonesia
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+          Wujudkan Masa Depan Bersama Kampus Terbaik
+        </h1>
+
+        <p class="text-lg text-gray-200 mb-8 leading-relaxed">
+          Universitas Pamulang menghadirkan pendidikan berkualitas,
+          fasilitas modern, dosen profesional, serta lingkungan belajar
+          yang inovatif untuk generasi masa depan.
+        </p>
+
+        <div class="flex flex-wrap gap-4">
+          <button class="bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-2xl font-semibold shadow-2xl transition">
+            Daftar Sekarang
+          </button>
+
+          <button class="border border-white hover:bg-white hover:text-black px-8 py-4 rounded-2xl font-semibold transition">
+            Virtual Tour
+          </button>
+        </div>
+      </div>
+
+      <div class="glass rounded-3xl p-8 shadow-2xl">
+        <h2 class="text-3xl font-bold mb-8">Kenapa Memilih Kami?</h2>
+
+        <div class="space-y-6">
+          <div class="flex gap-4 items-start">
+            <div class="bg-blue-500 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl">
+              🎓
+            </div>
+            <div>
+              <h3 class="font-bold text-xl">Dosen Berkualitas</h3>
+              <p class="text-gray-200">Tenaga pengajar profesional dan berpengalaman.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4 items-start">
+            <div class="bg-green-500 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl">
+              💻
+            </div>
+            <div>
+              <h3 class="font-bold text-xl">Teknologi Modern</h3>
+              <p class="text-gray-200">Laboratorium lengkap dan pembelajaran digital.</p>
+            </div>
+          </div>
+
+          <div class="flex gap-4 items-start">
+            <div class="bg-yellow-500 w-14 h-14 rounded-2xl flex items-center justify-center text-2xl">
+              🌎
+            </div>
+            <div>
+              <h3 class="font-bold text-xl">Jaringan Luas</h3>
+              <p class="text-gray-200">Kerja sama industri dan peluang karier global.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+
+      <img
+        src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop"
+        class="rounded-3xl shadow-2xl"
+        alt="kampus"
+      >
+
+      <div>
+        <p class="text-blue-700 font-semibold mb-3 uppercase tracking-[3px]">
+          Tentang Kampus
+        </p>
+
+        <h2 class="text-5xl font-extrabold mb-6 leading-tight">
+          Pendidikan Berkualitas Untuk Masa Depan Gemilang
+        </h2>
+
+        <p class="text-gray-600 leading-relaxed mb-6 text-lg">
+          Universitas Pamulang merupakan institusi pendidikan modern yang
+          berfokus pada inovasi, teknologi, dan pengembangan karakter.
+          Kami menyediakan lingkungan belajar terbaik bagi mahasiswa.
+        </p>
+
+        <div class="grid grid-cols-2 gap-6 mt-8">
+          <div class="bg-blue-50 p-6 rounded-2xl text-center">
+            <h3 class="text-4xl font-extrabold text-blue-700">15K+</h3>
+            <p>Mahasiswa Aktif</p>
+          </div>
+
+          <div class="bg-blue-50 p-6 rounded-2xl text-center">
+            <h3 class="text-4xl font-extrabold text-blue-700">120+</h3>
+            <p>Dosen Profesional</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Jurusan -->
+  <section id="jurusan" class="py-24 px-6 bg-gray-100">
+    <div class="max-w-7xl mx-auto text-center mb-16">
+      <p class="text-blue-700 font-semibold uppercase tracking-[3px] mb-3">
+        Program Studi
+      </p>
+
+      <h2 class="text-5xl font-extrabold mb-4">
+        Jurusan Populer
+      </h2>
+
+      <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+        Program pendidikan unggulan yang disesuaikan dengan kebutuhan industri modern.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+
+        <div class="p-8">
+          <h3 class="text-2xl font-bold mb-4">Teknik Informatika</h3>
+          <p class="text-gray-600 mb-6">
+            Fokus pada pemrograman, AI, cyber security, dan pengembangan software.
+          </p>
+          <button class="text-blue-700 font-semibold hover:underline">
+            Lihat Detail →
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+
+        <div class="p-8">
+          <h3 class="text-2xl font-bold mb-4">Manajemen Bisnis</h3>
+          <p class="text-gray-600 mb-6">
+            Belajar strategi bisnis, kepemimpinan, marketing, dan entrepreneurship.
+          </p>
+          <button class="text-blue-700 font-semibold hover:underline">
+            Lihat Detail →
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 transition duration-300">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" class="h-56 w-full object-cover">
+
+        <div class="p-8">
+          <h3 class="text-2xl font-bold mb-4">Desain Digital</h3>
+          <p class="text-gray-600 mb-6">
+            Mempelajari desain UI/UX, branding, animasi, dan media kreatif digital.
+          </p>
+          <button class="text-blue-700 font-semibold hover:underline">
+            Lihat Detail →
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Fasilitas -->
+  <section id="fasilitas" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-16">
+        <p class="text-blue-700 font-semibold uppercase tracking-[3px] mb-3">
+          Fasilitas Kampus
+        </p>
+
+        <h2 class="text-5xl font-extrabold mb-4">
+          Belajar Lebih Nyaman
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-8">
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover:bg-blue-700 hover:text-white transition duration-300 shadow-lg">
+          <div class="text-5xl mb-5">📚</div>
+          <h3 class="text-xl font-bold">Perpustakaan Digital</h3>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover:bg-blue-700 hover:text-white transition duration-300 shadow-lg">
+          <div class="text-5xl mb-5">💻</div>
+          <h3 class="text-xl font-bold">Lab Komputer</h3>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover:bg-blue-700 hover:text-white transition duration-300 shadow-lg">
+          <div class="text-5xl mb-5">🏀</div>
+          <h3 class="text-xl font-bold">Sport Center</h3>
+        </div>
+
+        <div class="bg-gray-100 rounded-3xl p-8 text-center hover:bg-blue-700 hover:text-white transition duration-300 shadow-lg">
+          <div class="text-5xl mb-5">☕</div>
+          <h3 class="text-xl font-bold">Cafe Mahasiswa</h3>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-24 px-6 bg-blue-700 text-white text-center">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-5xl font-extrabold mb-6">
+        Siap Menjadi Mahasiswa Hebat?
+      </h2>
+
+      <p class="text-xl text-blue-100 mb-10">
+        Bergabunglah bersama ribuan mahasiswa lainnya dan mulai perjalanan sukses Anda.
+      </p>
+
+      <button class="bg-white text-blue-700 px-10 py-5 rounded-2xl font-bold text-lg hover:scale-105 transition shadow-2xl">
+        Daftar Sekarang
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="kontak" class="bg-gray-900 text-gray-300 py-16 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+
+      <div>
+        <h2 class="text-3xl font-extrabold text-white mb-4">
+          Universitas Pamulang
+        </h2>
+        <p class="text-gray-400 leading-relaxed">
+          Kampus modern dengan pendidikan berkualitas dan fasilitas terbaik untuk masa depan.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-white mb-5">Menu</h3>
+        <ul class="space-y-3">
+          <li><a href="#" class="hover:text-white">Home</a></li>
+          <li><a href="#" class="hover:text-white">Tentang</a></li>
+          <li><a href="#" class="hover:text-white">Jurusan</a></li>
+          <li><a href="#" class="hover:text-white">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-white mb-5">Kontak</h3>
+        <ul class="space-y-3 text-gray-400">
+          <li>Email: info@kampusnusantara.ac.id</li>
+          <li>Telp: +62 812-3456-7890</li>
+          <li>Jakarta, Indonesia</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold text-white mb-5">Media Sosial</h3>
+        <div class="flex gap-4 text-3xl">
+          <span>📘</span>
+          <span>📸</span>
+          <span>▶️</span>
+          <span>🎵</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t border-gray-700 mt-12 pt-6 text-center text-gray-500">
+      © 2026 Universitas Pamulang Modern. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Login Admin Modal -->
+  <div id="loginModal" class="fixed inset-0 bg-black/60 hidden items-center justify-center z-[100] px-6">
+    <div class="bg-white rounded-3xl w-full max-w-md p-8 shadow-2xl relative animate-fadeIn">
+      <button onclick="closeLogin()" class="absolute top-5 right-5 text-2xl text-gray-500 hover:text-black">
+        ×
+      </button>
+
+      <h2 class="text-3xl font-extrabold mb-2 text-center text-gray-900">
+        Login Admin
+      </h2>
+
+      <p class="text-center text-gray-500 mb-8">
+        Masuk ke dashboard administrator
+      </p>
+
+      <form id="loginForm" class="space-y-5">
+        <div>
+          <label class="block mb-2 font-medium">Username</label>
+          <input
+            type="text"
+            id="username"
+            class="w-full border border-gray-300 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-blue-600"
+            placeholder="Masukkan username"
+            required
+          >
+        </div>
+
+        <div>
+          <label class="block mb-2 font-medium">Password</label>
+          <input
+            type="password"
+            id="password"
+            class="w-full border border-gray-300 rounded-2xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-blue-600"
+            placeholder="Masukkan password"
+            required
+          >
+        </div>
+
+        <button
+          type="submit"
+          class="w-full bg-blue-700 hover:bg-blue-800 text-white py-4 rounded-2xl font-semibold transition duration-300"
+        >
+          Login
+        </button>
+      </form>
+
+      <p id="loginMessage" class="mt-5 text-center font-medium"></p>
+    </div>
+  </div>
+
+  <!-- Dashboard Admin -->
+  <section id="adminDashboard" class="hidden fixed inset-0 bg-gray-100 z-[120] overflow-y-auto">
+    <div class="flex min-h-screen">
+
+      <!-- Sidebar -->
+      <aside class="w-72 bg-blue-800 text-white p-8">
+        <h2 class="text-3xl font-extrabold mb-10">
+          Admin Panel
+        </h2>
+
+        <nav class="space-y-3">
+          <div class="text-xs uppercase tracking-[3px] text-blue-200 mb-3 mt-2">
+            Menu Utama
+          </div>
+
+          <a href="#" class="block bg-blue-700 p-4 rounded-2xl">Dashboard</a>
+          <a href="#" class="block hover:bg-blue-700 p-4 rounded-2xl transition">Data Mahasiswa</a>
+          <a href="#" class="block hover:bg-blue-700 p-4 rounded-2xl transition">Pendaftaran</a>
+
+          <div class="border-t border-blue-600 my-5"></div>
+
+          <div class="text-xs uppercase tracking-[3px] text-blue-200 mb-3">
+            Keuangan
+          </div>
+
+          <a href="#pembayaran" class="block hover:bg-blue-700 p-4 rounded-2xl transition">
+            Pembayaran Kuliah
+          </a>
+
+          <a href="#daftarPembayaran" class="block hover:bg-blue-700 p-4 rounded-2xl transition">
+            Daftar Pembayaran
+          </a>
+
+          <div class="border-t border-blue-600 my-5"></div>
+
+          <div class="text-xs uppercase tracking-[3px] text-blue-200 mb-3">
+            Informasi
+          </div>
+
+          <a href="#informasi" class="block hover:bg-blue-700 p-4 rounded-2xl transition">
+            Informasi Kampus
+          </a>
+
+          <a href="#" class="block hover:bg-blue-700 p-4 rounded-2xl transition">Pengaturan</a>
+        </nav>
+
+        <button onclick="logoutAdmin()" class="mt-10 w-full bg-red-500 hover:bg-red-600 py-4 rounded-2xl font-semibold">
+          Logout
+        </button>
+      </aside>
+
+      <!-- Content -->
+      <main class="flex-1 p-10">
+        <div class="flex justify-between items-center mb-10">
+          <div>
+            <h1 class="text-4xl font-extrabold text-gray-900">
+              Dashboard Admin
+            </h1>
+            <p class="text-gray-500 mt-2">
+              Universitas Pamulang Management System
+            </p>
+          </div>
+        </div>
+
+        <!-- Statistik -->
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+
+          <div class="bg-white p-8 rounded-3xl shadow-lg">
+            <h3 class="text-gray-500 mb-3">Total Mahasiswa</h3>
+            <p class="text-5xl font-extrabold text-blue-700">15.240</p>
+          </div>
+
+          <div class="bg-white p-8 rounded-3xl shadow-lg">
+            <h3 class="text-gray-500 mb-3">Pendaftaran Baru</h3>
+            <p class="text-5xl font-extrabold text-green-600">1.230</p>
+          </div>
+
+          <div class="bg-white p-8 rounded-3xl shadow-lg">
+            <h3 class="text-gray-500 mb-3">Dosen Aktif</h3>
+            <p class="text-5xl font-extrabold text-purple-600">120</p>
+          </div>
+
+        </div>
+
+        <!-- Database Mahasiswa -->
+        <div class="bg-white rounded-3xl shadow-lg overflow-hidden">
+          <div class="p-8 border-b border-gray-200 flex justify-between items-center">
+            <h2 class="text-3xl font-extrabold">
+              Database Mahasiswa
+            </h2>
+
+            <button onclick="addStudent()" class="bg-blue-700 hover:bg-blue-800 text-white px-6 py-3 rounded-2xl font-semibold">
+              + Tambah Data
+            </button>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full">
+              <thead class="bg-gray-100 text-left">
+                <tr>
+                  <th class="p-5">NIM</th>
+                  <th class="p-5">Nama</th>
+                  <th class="p-5">Jurusan</th>
+                  <th class="p-5">Status</th>
+                </tr>
+              </thead>
+
+              <tbody id="studentTable">
+                <tr class="border-b">
+                  <td class="p-5">231011400001</td>
+                  <td class="p-5">Ahmad Fauzi</td>
+                  <td class="p-5">Teknik Informatika</td>
+                  <td class="p-5 text-green-600 font-semibold">Aktif</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400002</td>
+                  <td class="p-5">Siti Nurhaliza</td>
+                  <td class="p-5">Manajemen</td>
+                  <td class="p-5 text-green-600 font-semibold">Aktif</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400003</td>
+                  <td class="p-5">Budi Santoso</td>
+                  <td class="p-5">Teknik Informatika</td>
+                  <td class="p-5 text-green-600 font-semibold">Aktif</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400004</td>
+                  <td class="p-5">Dewi Lestari</td>
+                  <td class="p-5">Akuntansi</td>
+                  <td class="p-5 text-yellow-600 font-semibold">Cuti</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400005</td>
+                  <td class="p-5">Rizky Pratama</td>
+                  <td class="p-5">Sistem Informasi</td>
+                  <td class="p-5 text-green-600 font-semibold">Aktif</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400006</td>
+                  <td class="p-5">Nabila Putri</td>
+                  <td class="p-5">Manajemen</td>
+                  <td class="p-5 text-green-600 font-semibold">Aktif</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400007</td>
+                  <td class="p-5">Fajar Hidayat</td>
+                  <td class="p-5">Desain Komunikasi Visual</td>
+                  <td class="p-5 text-red-600 font-semibold">Nonaktif</td>
+                </tr>
+
+                <tr class="border-b">
+                  <td class="p-5">231011400008</td>
+                  <td class="p-5">Lina Marlina</td>
+                  <td class="p-5">Teknik Industri</td>
+                  <td class="p-5 text-green-600 font-semibold">Aktif</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+              <!-- Daftar Pembayaran -->
+        <div id="daftarPembayaran" class="mt-14 bg-white rounded-3xl shadow-lg overflow-hidden">
+          <div class="p-8 border-b border-gray-200">
+            <h2 class="text-3xl font-extrabold">
+              Daftar Pembayaran Mahasiswa
+            </h2>
+            <p class="text-gray-500 mt-2">
+              Riwayat pembayaran mahasiswa Universitas Pamulang
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 p-8 bg-gray-50">
+            <div class="bg-green-100 rounded-2xl p-6">
+              <h3 class="text-lg font-bold text-green-700 mb-2">Lunas</h3>
+              <p class="text-4xl font-extrabold text-green-700">120</p>
+              <p class="text-gray-600 mt-2">Mahasiswa sudah membayar</p>
+            </div>
+
+            <div class="bg-yellow-100 rounded-2xl p-6">
+              <h3 class="text-lg font-bold text-yellow-700 mb-2">Pending</h3>
+              <p class="text-4xl font-extrabold text-yellow-700">32</p>
+              <p class="text-gray-600 mt-2">Menunggu verifikasi pembayaran</p>
+            </div>
+
+            <div class="bg-red-100 rounded-2xl p-6">
+              <h3 class="text-lg font-bold text-red-700 mb-2">Belum Bayar</h3>
+              <p class="text-4xl font-extrabold text-red-700">15</p>
+              <p class="text-gray-600 mt-2">Mahasiswa belum melakukan pembayaran</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Informasi Kampus -->
+        <div id="informasi" class="mt-14 bg-white rounded-3xl shadow-lg overflow-hidden">
+          <div class="p-8 border-b border-gray-200">
+            <h2 class="text-3xl font-extrabold">
+              Informasi Kampus
+            </h2>
+            <p class="text-gray-500 mt-2">
+              Pengumuman dan informasi terbaru Universitas Pamulang
+            </p>
+          </div>
+
+          <div class="p-8 space-y-6">
+            <div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition">
+              <div class="flex justify-between items-center mb-3">
+                <h3 class="text-xl font-bold">Jadwal Ujian Semester</h3>
+                <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-semibold">
+                  Akademik
+                </span>
+              </div>
+              <p class="text-gray-600">
+                Ujian semester genap akan dimulai pada tanggal 10 Juni 2026.
+              </p>
+            </div>
+
+            <div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition">
+              <div class="flex justify-between items-center mb-3">
+                <h3 class="text-xl font-bold">Pembayaran UKT</h3>
+                <span class="bg-green-100 text-green-700 px-4 py-1 rounded-full text-sm font-semibold">
+                  Keuangan
+                </span>
+              </div>
+              <p class="text-gray-600">
+                Batas akhir pembayaran UKT semester ini adalah 25 Mei 2026.
+              </p>
+            </div>
+
+            <div class="border border-gray-200 rounded-2xl p-6 hover:shadow-lg transition">
+              <div class="flex justify-between items-center mb-3">
+                <h3 class="text-xl font-bold">Workshop Teknologi AI</h3>
+                <span class="bg-purple-100 text-purple-700 px-4 py-1 rounded-full text-sm font-semibold">
+                  Event
+                </span>
+              </div>
+              <p class="text-gray-600">
+                Workshop Artificial Intelligence akan diselenggarakan di Aula Utama.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Informasi Pembayaran Semester -->
+        <section id="informasiPembayaranSemester" class="mt-14">
+          <a href="#tablePembayaranSemester" class="block bg-white border border-gray-200 rounded-3xl p-6 hover:shadow-xl hover:border-blue-500 transition duration-300">
+            <div class="flex justify-between items-center mb-3">
+              <h3 class="text-2xl font-bold">Pembayaran Semester</h3>
+              <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold">
+                Akademik
+              </span>
+            </div>
+
+            <p class="text-gray-600 text-lg">
+              UAS dan pembayaran semester akan ditenggatkan pada tanggal 21 Mei 2026.
+            </p>
+          </a>
+        </section>
+
+        <!-- Table Pembayaran Semester -->
+        <section id="tablePembayaranSemester" class="mt-14">
+          <div class="bg-white rounded-3xl shadow-lg overflow-hidden border border-gray-200">
+            <div class="p-8 bg-blue-700 text-white">
+              <h2 class="text-3xl font-extrabold">
+                Table Pembayaran Semester
+              </h2>
+              <p class="text-blue-100 mt-2">
+                Data pembayaran semester mahasiswa Universitas Pamulang
+              </p>
+            </div>
+
+            <div class="overflow-x-auto p-8">
+              <table class="w-full border border-gray-200 rounded-2xl overflow-hidden">
+                <thead class="bg-gray-100 text-left">
+                  <tr>
+                    <th class="p-5">Semester</th>
+                    <th class="p-5">Tanggal Mulai</th>
+                    <th class="p-5">Batas Pembayaran</th>
+                    <th class="p-5">Jenis Ujian</th>
+                    <th class="p-5">Status</th>
+                  </tr>
+                </thead>
+
+                <tbody>
+                  <tr class="border-b hover:bg-gray-50 transition">
+                    <td class="p-5">Semester Genap 2026</td>
+                    <td class="p-5">28 April 2026</td>
+                    <td class="p-5">29 April 2026</td>
+                    <td class="p-5">UTS</td>
+                    <td class="p-5">
+                      <span class="bg-green-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold">
+                        Berlangsung
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-gray-50 transition">
+                    <td class="p-5">Semester Ganjil 2026</td>
+                    <td class="p-5">21 Mei 2026</td>
+                    <td class="p-5">13 Mei 2026</td>
+                    <td class="p-5">UAS</td>
+                    <td class="p-5">
+                      <span class="bg-red-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold">
+                        Akan Datang
+                      </span>
+                       <span class="bg-red-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold">
+                        <a href="Infomarsi.html">Infomasi Selanjutnya</a>
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Pembayaran Kuliah -->
+        <section id="pembayaran" class="mt-14">
+          <div class="bg-white rounded-3xl shadow-lg overflow-hidden">
+            <div class="p-8 border-b border-gray-200 flex justify-between items-center">
+              <div>
+                <h2 class="text-3xl font-extrabold">
+                  Pembayaran Kuliah
+                </h2>
+                <p class="text-gray-500 mt-2">
+                  Data pembayaran UKT mahasiswa Universitas Pamulang
+                </p>
+              </div>
+
+              <button onclick="addPayment()" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-2xl font-semibold shadow-lg">
+                + Tambah Pembayaran
+              </button>
+            </div>
+
+            <!-- Statistik Pembayaran -->
+            <div class="grid md:grid-cols-3 gap-6 p-8 bg-gray-50 border-b border-gray-200">
+              <div class="bg-green-100 rounded-2xl p-6">
+                <h3 class="text-lg font-bold text-green-700 mb-2">Lunas</h3>
+                <p class="text-4xl font-extrabold text-green-700">120</p>
+              </div>
+
+              <div class="bg-yellow-100 rounded-2xl p-6">
+                <h3 class="text-lg font-bold text-yellow-700 mb-2">Pending</h3>
+                <p class="text-4xl font-extrabold text-yellow-700">32</p>
+              </div>
+
+              <div class="bg-red-100 rounded-2xl p-6">
+                <h3 class="text-lg font-bold text-red-700 mb-2">Belum Bayar</h3>
+                <p class="text-4xl font-extrabold text-red-700">15</p>
+              </div>
+            </div>
+
+            <!-- Table Pembayaran -->
+            <div class="overflow-x-auto p-8 bg-white">
+              <table class="w-full border border-gray-200 rounded-2xl overflow-hidden">
+                <thead class="bg-blue-700 text-white text-left">
+                  <tr>
+                    <th class="p-5">NIM</th>
+                    <th class="p-5">Nama</th>
+                    <th class="p-5">Semester</th>
+                    <th class="p-5">Nominal</th>
+                    <th class="p-5">Tanggal</th>
+                    <th class="p-5">Status</th>
+                  </tr>
+                </thead>
+
+                <tbody id="paymentTable" class="bg-white">
+                  <tr class="border-b hover:bg-gray-50 transition">
+                    <td class="p-5">231011400001</td>
+                    <td class="p-5">Ahmad Fauzi</td>
+                    <td class="p-5">Semester 4</td>
+                    <td class="p-5">Rp 4.500.000</td>
+                    <td class="p-5">12 Mei 2026</td>
+                    <td class="p-5">
+                      <span class="bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold">
+                        Lunas
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr class="border-b hover:bg-gray-50 transition">
+                    <td class="p-5">231011400002</td>
+                    <td class="p-5">Siti Nurhaliza</td>
+                    <td class="p-5">Semester 2</td>
+                    <td class="p-5">Rp 4.500.000</td>
+                    <td class="p-5">10 Mei 2026</td>
+                    <td class="p-5">
+                      <span class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-full text-sm font-semibold">
+                        Pending
+                      </span>
+                    </td>
+                  </tr>
+
+                  <tr class="hover:bg-gray-50 transition">
+                    <td class="p-5">231011400003</td>
+                    <td class="p-5">Budi Santoso</td>
+                    <td class="p-5">Semester 6</td>
+                    <td class="p-5">Rp 5.000.000</td>
+                    <td class="p-5">-</td>
+                    <td class="p-5">
+                      <span class="bg-red-100 text-red-700 px-4 py-2 rounded-full text-sm font-semibold">
+                        Belum Bayar
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </section>
+
+  <!-- Javascript -->
+  <script>
+    const loginModal = document.getElementById('loginModal');
+    const loginMessage = document.getElementById('loginMessage');
+    const adminDashboard = document.getElementById('adminDashboard');
+
+    // Tambahkan event login ke tombol navbar
+    document.querySelectorAll('button').forEach(btn => {
+      if (btn.innerText.includes('Login')) {
+        btn.onclick = () => {
+          loginModal.classList.remove('hidden');
+          loginModal.classList.add('flex');
+        };
+      }
+    });
+
+    function closeLogin() {
+      loginModal.classList.add('hidden');
+      loginModal.classList.remove('flex');
+    }
+
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+
+      // Simulasi database login admin
+      const adminUser = 'admin';
+      const adminPass = 'admin123';
+
+      if (username === adminUser && password === adminPass) {
+        loginMessage.innerHTML = '<span class="text-green-600">Login berhasil...</span>';
+
+        setTimeout(() => {
+          closeLogin();
+          adminDashboard.classList.remove('hidden');
+        }, 1000);
+      } else {
+        loginMessage.innerHTML = '<span class="text-red-600">Username atau password salah</span>';
+      }
+    });
+
+    function logoutAdmin() {
+      adminDashboard.classList.add('hidden');
+    }
+
+    function addStudent() {
+      const nim = prompt('Masukkan NIM');
+      const nama = prompt('Masukkan Nama Mahasiswa');
+      const jurusan = prompt('Masukkan Jurusan');
+
+      if (nim && nama && jurusan) {
+        const table = document.getElementById('studentTable');
+
+        const row = `
+          <tr class="border-b">
+            <td class="p-5">${nim}</td>
+            <td class="p-5">${nama}</td>
+            <td class="p-5">${jurusan}</td>
+            <td class="p-5 text-green-600 font-semibold">Aktif</td>
+          </tr>
+        `;
+
+        table.innerHTML += row;
+      }
+    }
+
+    function addPayment() {
+      const nim = prompt('Masukkan NIM');
+      const nama = prompt('Masukkan Nama Mahasiswa');
+      const semester = prompt('Masukkan Semester');
+      const nominal = prompt('Masukkan Nominal Pembayaran');
+      const status = prompt('Status Pembayaran (Lunas/Pending/Belum Bayar)');
+
+      if (nim && nama && semester && nominal && status) {
+        const table = document.getElementById('paymentTable');
+
+        let color = 'text-green-600';
+
+        if (status.toLowerCase() === 'pending') {
+          color = 'text-yellow-600';
+        }
+
+        if (status.toLowerCase() === 'belum bayar') {
+          color = 'text-red-600';
+        }
+
+        const row = `
+          <tr class="border-b">
+            <td class="p-5">${nim}</td>
+            <td class="p-5">${nama}</td>
+            <td class="p-5">${semester}</td>
+            <td class="p-5">Rp ${nominal}</td>
+            <td class="p-5 ${color} font-semibold">${status}</td>
+          </tr>
+        `;
+
+        table.innerHTML += row;
+      }
+    }
+  </script>
+
+</body>
+</html>
